@@ -1,0 +1,24 @@
+{
+  "schemaVersion": 1,
+  "sections": [
+    {
+      "title": "建設業のICTを広げるためのICTサポート実施中",
+      "body": "オンライン、リアル訪問、セミナーを実施しています。",
+      "linkLabel": "ICTサポート・公式サイトを見る",
+      "url": "https://creastudio.co.jp/"
+    },
+    {
+      "title": "クリエスタジオメンバーズ",
+      "body": "よりコアな方へのツール、学習、資料の会員サイト。\n現在、無料体験中。2027年春に有料化予定です。",
+      "linkLabel": "メンバーズを見る",
+      "url": "https://member.creastudio.co.jp/"
+    },
+    {
+      "title": "クリエスタジオSNS",
+      "body": "展示会、セミナー、新情報発見、面白い取り組み体験を発信しています。",
+      "linkLabel": "SNS一覧を見る",
+      "url": "https://creastudio.co.jp/sns/",
+      "image": "QRsns.png"
+    }
+  ]
+}

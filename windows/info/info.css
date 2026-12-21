@@ -1,0 +1,18 @@
+:root {font-family:Meiryo,"メイリオ",sans-serif;color:#2d3082;background:white;font-synthesis:none}
+* {box-sizing:border-box}
+body {margin:0;border-top:4px solid #2d3082;line-height:1.9;font-size:14px}
+main {width:min(640px,calc(100% - 36px));margin:28px auto}
+header img {width:230px;max-width:100%;height:auto}
+h1 {font-size:19px;margin:18px 0 12px}
+#status {font-size:12px;color:#536483}
+section {border:1px solid #dfe6f1;background:#f1f8fd;border-radius:12px;padding:22px;margin:18px 0}
+h2 {font-size:19px;line-height:1.7;margin:0}
+section p {white-space:pre-line;margin:12px 0 16px;color:#192343}
+a {color:#2d3082;text-underline-offset:.2em}
+.action,button {display:inline-block;border:1px solid #269dd8;background:white;color:#2d3082;border-radius:7px;padding:8px 14px;text-decoration:none;font:inherit;font-size:13px;cursor:pointer}
+.action:hover,button:hover {background:#e1f2fb}
+button:disabled {opacity:.5;cursor:wait}
+:focus-visible {outline:3px solid #269dd8;outline-offset:4px}
+.qr {display:block;width:140px;height:140px;max-width:100%;margin-top:18px}
+footer {display:flex;align-items:center;flex-wrap:wrap;gap:20px;font-size:12px;margin:24px 0}
+@media(max-width:420px) {section {padding:18px}h2 {font-size:17px}}
