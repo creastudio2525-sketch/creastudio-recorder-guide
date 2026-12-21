@@ -1,0 +1,152 @@
+<!doctype html>
+<html lang="ja">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#2D3082">
+  <meta name="description" content="Windows版 CreaStudioRecorder の使い方。実際の画面で、モニター・PC音とマイク・クリック表示・録画と一時停止・コメント付きの保存・待機時間の省略を順番に案内します。">
+  <title>CreaStudioRecorder Windows版｜画面録画の使い方</title>
+  <link rel="icon" href="assets/brand-mark.png" type="image/png">
+  <link rel="stylesheet" href="guide.css">
+  <script src="guide.js" defer></script>
+</head>
+<body id="top">
+  <a class="skip-link" href="#main">本文へ移動</a>
+  <header class="site-header">
+    <div class="wrap header-inner">
+      <a href="#top" class="brand" aria-label="CreaStudioRecorder Windows版ガイドの先頭へ">
+        <img src="assets/brand-wordmark.png" width="2696" height="529" alt="CreaStudio">
+        <span>Windows版 使い方ガイド</span>
+      </a>
+      <a class="header-download" href="#app-download">ダウンロード</a>
+    </div>
+  </header>
+
+  <main id="main">
+    <section class="hero wrap" aria-labelledby="page-title">
+      <div class="hero-copy">
+        <p class="product-name"><img src="assets/brand-mark.png" width="40" height="44" alt="">CreaStudioRecorder</p>
+        <h1 id="page-title">画面録画の<br>使い方</h1>
+        <p class="hero-intro">PC操作を記録して、あとから見返す。<br>録画から保存まで、画面を見ながら進められます。</p>
+        <p class="platform">Windows版 <span>v1.5.3</span><br><small>Windows 11 x64で動作確認</small></p>
+        <div class="hero-actions">
+          <a class="button button-primary" href="#record">録画の手順を見る <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 4v15m-6-6 6 6 6-6"/></svg></a>
+          <a class="text-link" href="#app-download">Windows版をダウンロード</a>
+        </div>
+        <p class="hero-note">PCの音とマイクを同時に録音。クリックした場所と操作名も動画に残せます。</p>
+      </div>
+      <figure class="hero-screen">
+        <a class="screenshot-link" href="assets/screens/main-ready.jpg" aria-label="アプリのメイン画面を拡大する">
+          <img src="assets/screens/main-ready.jpg" width="398" height="653" alt="CreaStudioRecorder v1.5.3のメイン画面。モニター名、音声、クリック表示、画質、保存先、録画開始ボタンが並ぶ" fetchpriority="high">
+        </a>
+        <figcaption>録画前のメイン画面 <span>クリックして拡大</span></figcaption>
+      </figure>
+    </section>
+
+    <nav class="chapter-nav" aria-label="ページ内の目次">
+      <div class="wrap nav-scroll">
+        <a href="#record">録画の手順</a><a href="#audio">音声</a><a href="#clicks">クリック表示</a><a href="#quality">画質</a><a href="#save">保存</a><a href="#idle-cut">待機時間の省略</a><a href="#faq">困ったとき</a>
+      </div>
+    </nav>
+
+    <div class="wrap guide-body">
+      <section class="chapter" id="record" aria-labelledby="record-title">
+        <div class="section-heading"><h2 id="record-title">まずは、録画してみましょう</h2><p>基本の操作は、画面を選んで、録画を始めて、保存するだけです。</p></div>
+        <article class="instruction-row">
+          <div class="instruction-copy"><p class="step-label">手順 1</p><h3>録画したいモニターに<br>アプリを置く</h3><p>CreaStudioRecorderのウィンドウを、<strong>録画したいモニターへ移動</strong>します。「録画する画面（自動）」に表示されるモニター名を確認してください。</p><p>録画する範囲は、そのモニターの画面全体です。モニターを選ぶ設定は必要ありません。</p></div>
+          <figure class="detail-screen"><a class="screenshot-link crop" style="aspect-ratio:398/67" href="assets/screens/main-ready.jpg" aria-label="録画するモニター名の表示を拡大する"><img style="top:-226.866%" src="assets/screens/main-ready.jpg" width="398" height="653" alt="録画する画面（自動）に、モニター3・1920×1080と表示されている" loading="lazy"></a><figcaption>ここに表示されたモニター全体を録画します。</figcaption></figure>
+        </article>
+        <aside class="note"><strong>録画を始めた時点で、対象のモニターは固定されます。</strong><p>録画中にアプリや操作バーを動かしても録画先は変わりません。別のモニターに切り替えるときは、停止してからアプリを移動し、新しく録画してください。</p></aside>
+        <article class="instruction-row">
+          <div class="instruction-copy"><p class="step-label">手順 2</p><h3>音声と保存先を確認する</h3><p><strong>「パソコン音」「マイク」</strong>は、初期状態で両方オンです。不要な音源はチェックを外します。録音する機器と音量は、この画面で変更できます。</p><p>保存先の「変更」から、動画を保存するフォルダーを選べます。初期の保存先は<strong>「ビデオ\CreaStudioRecorder」</strong>です。</p><a class="text-link" href="#audio">音声テストの使い方を見る</a></div>
+          <div class="screen-stack">
+            <figure class="detail-screen"><a class="screenshot-link crop" style="aspect-ratio:398/113" href="assets/screens/main-ready.jpg" aria-label="パソコン音とマイクの設定を拡大する"><img style="top:-193.805%" src="assets/screens/main-ready.jpg" width="398" height="653" alt="パソコン音とマイクが両方オン。機器の選択欄、音量スライダー、テストボタンがある" loading="lazy"></a><figcaption>録音する音と機器を確認。</figcaption></figure>
+            <figure class="detail-screen"><a class="screenshot-link crop" style="aspect-ratio:398/59" href="assets/screens/main-ready.jpg" aria-label="保存先の変更と開くボタンを拡大する"><img style="top:-813.559%" src="assets/screens/main-ready.jpg" width="398" height="653" alt="保存先の表示と、その右にある変更・開くボタン" loading="lazy"></a><figcaption>「変更」で保存先を選び、「開く」でフォルダーを確認。</figcaption></figure>
+          </div>
+        </article>
+        <article class="instruction-row start-row">
+          <div class="instruction-copy"><p class="step-label">手順 3</p><h3>「録画を開始」を押す</h3><p>画面下の<strong>「● 録画を開始」</strong>を押します。<strong>「1 → スタート」</strong>のカウントダウン後に、録画が始まります。</p><p>カウントダウン中にやめる場合は、<kbd>Esc</kbd> または「キャンセル」を押してください。</p><p class="shortcut">操作キー <kbd>Ctrl</kbd> + <kbd>Shift</kbd> + <kbd>F9</kbd></p></div>
+          <div class="screen-stack">
+            <figure class="detail-screen"><a class="screenshot-link crop" style="aspect-ratio:398/67" href="assets/screens/main-ready.jpg" aria-label="録画を開始ボタンを拡大する"><img style="top:-820.896%" src="assets/screens/main-ready.jpg" width="398" height="653" alt="画面下部にある紺色の録画を開始ボタン" loading="lazy"></a><figcaption>「録画を開始」を押します。</figcaption></figure>
+            <figure class="countdown-screen"><a class="screenshot-link" href="assets/screens/countdown.png" aria-label="1秒からのカウントダウン表示例を拡大する"><img src="assets/screens/countdown.png" width="468" height="380" alt="録画前に表示される、CreaStudioRecorder・1・Escでキャンセルのカウントダウン" loading="lazy"></a><figcaption>カウントダウンの表示例</figcaption></figure>
+          </div>
+        </article>
+        <article class="toolbar-guide">
+          <div class="toolbar-copy"><p class="step-label">手順 4</p><h3>操作バーで一時停止・停止する</h3><p>録画対象のモニターに、コンパクトな操作バーが表示されます。<strong>左側のつまみをドラッグ</strong>すると、位置を動かせます。</p></div>
+          <figure><a class="screenshot-link" href="assets/screens/toolbar-recording.png" aria-label="録画中の操作バーを拡大する"><img src="assets/screens/toolbar-recording.png" width="712" height="140" alt="録画中の操作バー。左に移動用のつまみ、録画中の表示と録画時間、右に一時停止・停止ボタン、下に録画モニター名" loading="lazy"></a><figcaption>録画時間と、録画するモニター名を確認できます。</figcaption></figure>
+          <dl class="toolbar-actions"><div><dt>一時停止</dt><dd>録画を一時的に止めます。この間の映像・音声・時間は動画に入りません。</dd></div><div><dt>再開</dt><dd>「一時停止」が「再開」に変わります。押すと続きから録画します。</dd></div><div><dt>停止</dt><dd>録画を終え、コメント入力と保存へ進みます。</dd></div></dl>
+          <figure class="paused-example"><a class="screenshot-link" href="assets/screens/toolbar-paused.png" aria-label="一時停止中の操作バーを拡大する"><img src="assets/screens/toolbar-paused.png" width="712" height="140" alt="一時停止中と表示された操作バー。一時停止ボタンが再開に変わっている" loading="lazy"></a><figcaption>一時停止中の表示例。操作バー自体は録画されません。</figcaption></figure>
+        </article>
+        <div class="next-step"><span>手順 5</span><a href="#save">停止したら、コメントを付けて保存します <span aria-hidden="true">↓</span></a></div>
+      </section>
+
+      <section class="chapter" id="audio" aria-labelledby="audio-title">
+        <div class="section-heading"><h2 id="audio-title">PCの音と、自分の声を入れる</h2><p>録画を始める前に、使う機器と音量を確かめられます。</p></div>
+        <div class="two-column audio-layout">
+          <div><h3>録音する音を選ぶ</h3><dl class="definition-list"><div><dt>パソコン音</dt><dd>PCで再生している音を録音します。普段音を聞いているスピーカーやヘッドホンを選びます。</dd></div><div><dt>マイク</dt><dd>自分の説明や周囲の音を録音します。使いたいマイクを選びます。</dd></div></dl><p>右側のスライダーで、録音するときの音量を調整します。PC音とマイクは、保存する動画の1つの音声トラックにまとまります。</p><figure class="detail-screen"><a class="screenshot-link crop" style="aspect-ratio:398/113" href="assets/screens/main-ready.jpg" aria-label="音声機器と音量スライダーを拡大する"><img style="top:-193.805%" src="assets/screens/main-ready.jpg" width="398" height="653" alt="パソコン音とマイクの機器選択欄、録音レベルのスライダー、テストボタン" loading="lazy"></a><figcaption>初期状態では、PC音とマイクが両方オンです。</figcaption></figure></div>
+          <div><h3>「テスト」で確認する</h3><ol class="plain-steps"><li><strong>パソコン音の「テスト」</strong>を押すと、選んだスピーカーから確認音が鳴ります。</li><li><strong>マイクの「テスト」</strong>を押して話すと、約5秒間、入力レベルが表示されます。</li></ol><p>機器を接続し直したときは、<strong>「音声機器を更新」</strong>を押して、選び直してください。</p><figure class="detail-screen"><a class="screenshot-link crop" style="aspect-ratio:398/92" href="assets/screens/microphone-test.jpg" aria-label="マイクテスト中の入力レベルを拡大する"><img style="top:-568.478%" src="assets/screens/microphone-test.jpg" width="398" height="668" alt="マイクに向かって話してくださいという案内と、音量に合わせて伸びる青い入力レベルのバー" loading="lazy"></a><figcaption>マイクテスト中の入力レベル</figcaption></figure><p class="small-note">機器名はお使いのPCによって異なります。</p></div>
+        </div>
+      </section>
+
+      <section class="chapter" id="clicks" aria-labelledby="clicks-title">
+        <div class="section-heading"><h2 id="clicks-title">クリックした場所と操作名を残す</h2><p>操作を見返すときに、どのボタンを押したか分かりやすくします。</p></div>
+        <div class="two-column">
+          <div><h3>初期値は「コメント付き」</h3><p>「クリック表示」で、<strong>コメント付き・波紋のみ・表示しない</strong>から選べます。マウスカーソルを映すかどうかは、左の「カーソル」で切り替えます。</p><dl class="definition-list compact"><div><dt>コメント付き</dt><dd>波紋と「左クリック」「右クリック」「中クリック」を表示。</dd></div><div><dt>波紋のみ</dt><dd>文字を付けず、クリック位置を波紋で表示。</dd></div><div><dt>表示しない</dt><dd>クリック位置の表示をオフにします。</dd></div></dl></div>
+          <figure class="detail-screen"><a class="screenshot-link crop" style="aspect-ratio:398/143" href="assets/screens/click-options.jpg" aria-label="クリック表示の選択肢を拡大する"><img style="top:-227.273%" src="assets/screens/click-options.jpg" width="398" height="653" alt="クリック表示のプルダウンを開いた画面。コメント付き・波紋のみ・表示しないの3つが並ぶ" loading="lazy"></a><figcaption>「クリック表示」の選択肢</figcaption></figure>
+        </div>
+        <div class="click-examples" aria-label="保存した動画に表示された3種類のクリック"><figure><a class="screenshot-link" href="assets/screens/click-left.png" aria-label="録画に映った左クリック表示を拡大する"><img src="assets/screens/click-left.png" width="190" height="112" alt="紺色の波紋の横に、紺色背景と白文字の左クリックが表示されている" loading="lazy"></a><figcaption>左クリック</figcaption></figure><figure><a class="screenshot-link" href="assets/screens/click-right.png" aria-label="録画に映った右クリック表示を拡大する"><img src="assets/screens/click-right.png" width="190" height="112" alt="クリック位置に固定された波紋と右クリックのラベル" loading="lazy"></a><figcaption>右クリック</figcaption></figure><figure><a class="screenshot-link" href="assets/screens/click-middle.png" aria-label="録画に映った中クリック表示を拡大する"><img src="assets/screens/click-middle.png" width="190" height="112" alt="クリック位置に固定された波紋と中クリックのラベル" loading="lazy"></a><figcaption>中クリック</figcaption></figure></div>
+        <p class="small-note">上の3枚は保存動画から切り出した実際の表示です。ラベルはクリック位置の近くに固定され、カーソルには追従しません。0.75秒保持したあと、0.15秒で薄くなって消えます。</p>
+      </section>
+
+      <section class="chapter" id="quality" aria-labelledby="quality-title">
+        <div class="section-heading"><h2 id="quality-title">長時間なら「軽量」、動きを残すなら「標準」</h2><p>どちらも、モニターの元の解像度で画面全体を記録します。</p></div>
+        <div class="two-column">
+          <div class="table-scroll"><table class="quality-table"><caption>画質の違い</caption><thead><tr><th scope="col">項目</th><th scope="col">軽量 <span>初期値</span></th><th scope="col">標準</th></tr></thead><tbody><tr><th scope="row">解像度</th><td>モニターの元の解像度</td><td>モニターの元の解像度</td></tr><tr><th scope="row">映像</th><td>15コマ／秒</td><td>30コマ／秒</td></tr><tr><th scope="row">圧縮画質値</th><td>50</td><td>62</td></tr><tr><th scope="row">音声</th><td>96 kbps</td><td>128 kbps</td></tr><tr><th scope="row">使いどころ</th><td>容量を抑えた長時間の操作記録</td><td>動きや細かな文字を見返す記録</td></tr></tbody></table><p class="small-note">保存形式はMP4です。動画の容量は、画面の動きや表示内容、録音する音によって変わります。</p></div>
+          <div class="screen-stack"><figure class="detail-screen"><a class="screenshot-link crop" style="aspect-ratio:398/114" href="assets/screens/quality-options.jpg" aria-label="軽量と標準の選択肢を拡大する"><img style="top:-322.807%" src="assets/screens/quality-options.jpg" width="398" height="653" alt="画質のプルダウンに軽量（長時間向け・初期設定）と標準（文字の読みやすさを優先）が並ぶ" loading="lazy"></a><figcaption>初期状態は「軽量」です。</figcaption></figure><figure class="detail-screen"><a class="screenshot-link crop" style="aspect-ratio:398/66" href="assets/screens/quality-standard.jpg" aria-label="標準画質を選んだ画面を拡大する"><img style="top:-562.121%" src="assets/screens/quality-standard.jpg" width="398" height="653" alt="標準画質を選択した画面。その下に元の解像度・30コマ／秒と説明が出ている" loading="lazy"></a><figcaption>「標準」を選ぶと、30コマ／秒に切り替わります。</figcaption></figure></div>
+        </div>
+      </section>
+
+      <section class="chapter" id="save" aria-labelledby="save-title">
+        <div class="section-heading"><p class="step-label">手順 5</p><h2 id="save-title">コメントを付けて、保存する</h2><p>録画を停止したら、内容が分かる名前を付けて保存できます。</p></div>
+        <div class="two-column save-layout">
+          <div><h3>コメントはファイル名に入ります</h3><p>停止後の画面で「コメント」を入力し、<strong>「保存」</strong>を押します。コメントが不要なら「コメントなしで保存」を選べます。</p><figure class="dialog-screen"><a class="screenshot-link" href="assets/screens/comment-filled.png" aria-label="コメントを入力した保存画面を拡大する"><img src="assets/screens/comment-filled.png" width="920" height="662" alt="録画のコメントに基本操作と入力し、保存するファイル名にコメントと録画時間が反映された画面" loading="lazy"></a><figcaption>コメントと保存名の表示例</figcaption></figure></div>
+          <div><h3>保存完了の通知を確認する</h3><p><strong>「保存完了しました。開きますか？」</strong>と表示されます。「はい」で動画を開き、「いいえ」で閉じます。</p><figure class="dialog-screen saved-notice"><a class="screenshot-link" href="assets/screens/save-complete.jpg" aria-label="保存完了と動画を開く確認を拡大する"><img src="assets/screens/save-complete.jpg" width="334" height="268" alt="保存完了しましたという通知。ファイル名の下に開きますか？と、はい・いいえのボタンがある" loading="lazy"></a><figcaption>保存完了の通知例</figcaption></figure><p>あとから見返すときは、メイン画面の保存先にある<strong>「開く」</strong>を押して、フォルダーから動画を選びます。</p></div>
+        </div>
+        <div class="file-example"><div><h3>保存されるファイル名</h3><p>開始日時 ＋ コメント ＋ 録画時間 ＋ .mp4</p></div><div class="filename"><code>202612200930基本操作15分.mp4</code><p>2026年12月20日 9:30開始 ／ コメント「基本操作」 ／ 15分</p></div></div>
+        <p class="small-note">録画時間には一時停止中を含みません。1分以上の録画は、ファイル名の録画時間を分単位で表します。ファイル名に使えない文字は「_」に置き換えます。同じ名前がある場合は、連番を付けて保存します。</p>
+      </section>
+
+      <section class="chapter" id="idle-cut" aria-labelledby="idle-title">
+        <div class="section-heading"><h2 id="idle-title">待機時間を省略した動画も作る</h2><p>必要なときだけオンにする、録画後の追加機能です。<strong>初期値はOFF</strong>です。</p></div>
+        <div class="two-column">
+          <div><p>録画前に<strong>「待機時間を省略した動画も作成」</strong>をオンにします。録画の保存後、画面がほぼ静止し、音声が無音相当で、PCの操作もない状態が<strong>1分以上続いた区間</strong>を探します。</p><p>前後3秒ずつは残し、間の待機時間を省略します。元動画は残したまま、<strong>「元の名前_省略版.mp4」</strong>を同じフォルダーに作成します。</p><figure class="detail-screen"><a class="screenshot-link crop" style="aspect-ratio:398/53" href="assets/screens/idle-option.jpg" aria-label="待機時間の省略をオンにした設定例を拡大する"><img style="top:-822.642%" src="assets/screens/idle-option.jpg" width="398" height="653" alt="待機時間を省略した動画も作成のチェックをオンにした画面" loading="lazy"></a><figcaption>この画像はオンにした例です。通常はOFF。</figcaption></figure></div>
+          <div><figure class="notice-frame"><a class="screenshot-link" href="assets/screens/idle-cut-notice.png" aria-label="動画に挿入される待機時間省略の案内を拡大する"><img src="assets/screens/idle-cut-notice.png" width="1280" height="720" alt="省略版の動画に入る、待機時間を省略しましたという案内と省略した時間の表示例" loading="lazy"></a><figcaption>つなぎ目に、省略した時間を2秒間表示します。</figcaption></figure><p class="small-note">省略する区間がなければ元動画だけを保存します。解析・編集には時間と追加の空き容量が必要です。途中で「省略版の作成を中止」を選んでも、元動画は残ります。</p></div>
+        </div>
+      </section>
+
+      <section class="chapter download-section" id="app-download" aria-labelledby="download-title">
+        <div><h2 id="download-title">Windows版をダウンロード</h2><p>インストーラーを開き、表示される手順に従ってインストールします。起動後は、スタートメニューの「CreaStudioRecorder」から開けます。</p><p class="download-meta">v1.5.3 ／ Windows x64 ／ 約83 MB<br><span>Windows 11 x64で動作確認。Windows 10での実機確認は未実施です。</span></p></div>
+        <div class="download-action"><a class="button button-primary" href="https://github.com/creastudio2525-sketch/creastudio-recorder-guide/releases/download/windows-v1.5.3/CreaStudioRecorder-Setup-Windows-x64.exe" download="CreaStudioRecorder-Setup-Windows-x64.exe">インストーラーをダウンロード <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3v12m-5-5 5 5 5-5M5 16v5h14v-5"/></svg></a><p class="small-note">旧版から更新する場合は、録画を保存してアプリを閉じてから実行してください。</p><a class="text-link release-link" href="https://github.com/creastudio2525-sketch/creastudio-recorder-guide/releases/tag/windows-v1.5.3">配布ファイルと更新内容を確認する</a></div>
+      </section>
+
+      <section class="chapter" id="faq" aria-labelledby="faq-title">
+        <div class="section-heading"><h2 id="faq-title">困ったとき</h2><p>録画前の機器確認と、保存後の確認に。</p></div>
+        <div class="faq-list">
+          <details><summary>別のモニターを録画したい</summary><div><p>録画前に、CreaStudioRecorderの設定ウィンドウを録画したいモニターへ移動します。「録画する画面（自動）」のモニター名を確認してください。録画が始まると対象は固定されます。別のモニターへ切り替えるときは、一度停止してから新しく録画します。</p></div></details>
+          <details><summary>PCの音やマイクの声が入らない</summary><div><p>必要な音源にチェックが入っているか、正しい機器を選んでいるかを確認し、「テスト」を押してください。機器を接続し直したら「音声機器を更新」を押します。マイクを読み込めないときは、Windowsのマイク利用の設定も確認してください。</p><a href="#audio">音声テストの説明へ</a></div></details>
+          <details><summary>保存した動画はどこにある？</summary><div><p>初期の保存先は「ビデオ\CreaStudioRecorder」です。変更した場合は、メイン画面の「保存先」に選んだフォルダーが表示されます。その右の「開く」から確認できます。</p></div></details>
+          <details><summary>録画中にPCの電源が落ちた、アプリが終了した</summary><div><p>アプリをもう一度開くと、中断した録画の自動復旧を試みます。「未完了の録画を復旧」が表示された場合は、そこから再試行もできます。</p><p>復旧できるのは、ディスクに完全に書き込めた映像・音声の区間です。電源断直前の未確定部分など、すべての内容を復旧できるわけではありません。復旧処理には追加の空き容量が必要です。</p></div></details>
+          <details><summary>長時間録画で容量を抑えたい</summary><div><p>画質を「軽量」にします。元の解像度を保ちながら15コマ／秒と圧縮画質値50で記録します。録画前に十分な空き容量を確保し、必要に応じて保存先を変更してください。</p><a href="#quality">画質の違いを見る</a></div></details>
+          <details><summary>省略版ができない、作成に時間がかかる</summary><div><p>「待機時間を省略した動画も作成」は初期状態でOFFです。オンでも、3つの条件に当てはまる区間がなければ、省略版は作成しません。録画全体を解析するため、長い動画ほど処理に時間がかかります。中止した場合も元動画は保存されています。</p></div></details>
+          <details><summary>起動に必要なコンポーネントの案内が出る</summary><div><p>Windowsのメディア機能とVisual C++ x64ランタイムを確認してください。Windows Nでは、メディア機能パックが必要になる場合があります。配布ファイルに同梱した「はじめに.txt」にも、動作環境を記載しています。</p></div></details>
+        </div>
+        <p class="screenshot-note">画面はWindows版 v1.5.3です。機器名・モニター名・保存先は環境により異なります。操作バーの時間、コメント入力、カウントダウン、保存通知は説明用の表示例です。</p>
+      </section>
+    </div>
+  </main>
+
+  <footer class="site-footer"><div class="wrap footer-inner"><div><img src="assets/brand-wordmark.png" width="2696" height="529" alt="CreaStudio"><p>株式会社CreaStudio（クリエスタジオ）</p></div><nav aria-label="フッター"><a href="../">Android版の使い方</a><a href="https://creastudio.co.jp/">公式サイト</a><a href="#top">ページの先頭へ</a></nav></div></footer>
+
+  <dialog id="image-viewer" aria-labelledby="viewer-title"><div class="viewer-toolbar"><p id="viewer-title">画面を拡大</p><form method="dialog"><button autofocus aria-label="拡大画像を閉じる">閉じる <span aria-hidden="true">×</span></button></form></div><div class="viewer-content"><img id="viewer-image" alt=""></div></dialog>
+</body>
+</html>
